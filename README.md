@@ -30,7 +30,7 @@
 ### 📊 آمار گیت‌هاب
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HolySheikh&show_icons=true&theme=dark" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HolySheikh&show_icons=true&theme=radical" />
 </p>
 
 ---
